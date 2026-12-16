@@ -1,0 +1,84 @@
+body {
+    background-color: #121011;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    color: #F2EDE4;
+    position: relative;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -24px;
+    z-index: -1;
+    background-image: url("dota.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(18px);
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+#roshan {
+    width: 150px;
+    height: auto;
+}
+
+#header-text {
+    color: #F2EDE4;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+header {
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #1A1718;
+    max-width: 780px;
+    width: 100%;
+    gap: 28px;
+    border-radius: 12px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.patch {
+    width: 100%;
+    height: auto;
+    background-color: #1A1718;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+.patch-meta span {
+    color: #F2EDE4;
+}
+
+.patch-meta time, code {
+    color: #9A908E;
+}
+
+.patch-title {
+    color: #F2EDE4;
+}
+
+.patch-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px
+}
+
+.tag {
+    color: #D94436;
+}
